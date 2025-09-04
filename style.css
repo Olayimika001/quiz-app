@@ -1,0 +1,36 @@
+h1{
+    text-align: center;
+    margin: 10px;
+    margin-top: 20px;
+}
+.quiz-container{
+    width: 400px;
+    margin: 30px auto;
+    text-align: center;
+    border: 1px solid black;
+    padding: 10px;
+}
+.next{
+    background-color: blue;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+.options{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.option{
+    background-color: rgb(123, 123, 196);
+    padding: 10px 20px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
